@@ -6,17 +6,17 @@
 </div>
 
 
-[![NêÂ­veis de autonomia](guia/assets/banner.jpg)](https://inematds.github.io/niveis-autonomia/guia/)
+[![NêÂ­veis de autonomia](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
 ## O que êÂ©
 
-Kit para medir quanta liberdade vocêÂª deu êÂ  IA em cada tarefa, na escada **AL1 a AL5**: do AL1 (vocêÂª faz sozinho) ao AL5 (a IA roda sozinha, com horêÂ¡rio, regra e alarme). êâ° a mesma escada do kit [nivel-ia](https://inematds.github.io/nivel-ia/guia/); este aqui olha a liberdade: modo de permissêÂ£o, o que a IA mexeu fora da mêÂ¡quina e onde precisa existir o gatilho de chamar humano. Serve para quem usa IA no trabalho e quer saber o que ainda faz na mêÂ£o e o que jêÂ¡ pode entregar. VocêÂª comeêÂ§a com uma ficha de papel; quem usa o Claude Code liga um registro automêÂ¡tico que lêÂª as prêÂ³prias sessêÂµes, classifica cada uma e anota toda conexêÂ£o usada. Precisa de Python 3 e, para o registro automêÂ¡tico, de histêÂ³rico do Claude Code.
+Kit para medir quanta liberdade vocêÂª deu êÂ  IA em cada tarefa, na escada **AL1 a AL5**: do AL1 (vocêÂª faz sozinho) ao AL5 (a IA roda sozinha, com horêÂ¡rio, regra e alarme). êâ° a mesma escada do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/); este aqui olha a liberdade: modo de permissêÂ£o, o que a IA mexeu fora da mêÂ¡quina e onde precisa existir o gatilho de chamar humano. Serve para quem usa IA no trabalho e quer saber o que ainda faz na mêÂ£o e o que jêÂ¡ pode entregar. VocêÂª comeêÂ§a com uma ficha de papel; quem usa o Claude Code liga um registro automêÂ¡tico que lêÂª as prêÂ³prias sessêÂµes, classifica cada uma e anota toda conexêÂ£o usada. Precisa de Python 3 e, para o registro automêÂ¡tico, de histêÂ³rico do Claude Code.
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/niveis-autonomia/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=IBnQDJF2eXw
 
@@ -62,10 +62,10 @@ Tudo roda local, sem chamar API. O registro fica em `registro/` (fora do git). O
 
 ## Limites
 
-NêÂ£o vêÂª se vocêÂª aprovou no prompt (sêÂ³ o modo de permissêÂ£o); chamadas de API dentro de scripts aparecem como `bash:python3`; nêÂ£o lêÂª o Codex (o [nivel-ia](https://inematds.github.io/nivel-ia/guia/) lêÂª); AL1 sêÂ³ existe na ficha; o degrau mede liberdade, nêÂ£o acerto.
+NêÂ£o vêÂª se vocêÂª aprovou no prompt (sêÂ³ o modo de permissêÂ£o); chamadas de API dentro de scripts aparecem como `bash:python3`; nêÂ£o lêÂª o Codex (o [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/) lêÂª); AL1 sêÂ³ existe na ficha; o degrau mede liberdade, nêÂ£o acerto.
 
 ---
-Parte do [INEMA.CLUB](https://inema.club). ConteêÂºdo aberto e gratuito.
+Parte do [ARCKHÉ AI](https://ARCKHÉ AI). ConteêÂºdo aberto e gratuito.
 
 ---
 

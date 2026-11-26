@@ -1,6 +1,6 @@
 # CLAUDE.md — niveis-autonomia
 
-Kit que mede quanta liberdade você deu à IA, na escada AL1–AL5 (a mesma do kit `nivel-ia` e do `relogio-2027`): degrau por sessêo, modo de permissêo, AL5 que mexeu fora da máquina (onde precisa do gatilho de chamar humano) e conexões. Guia em guia/ (PT) + guia/en + guia/es; README em 3 idiomas. Autor dos commits: inematds <inematds@gmail.com>.
+Kit que mede quanta liberdade você deu à IA, na escada AL1–AL5 (a mesma do kit `nivel-ia` e do `relogio-2027`): degrau por sessêo, modo de permissêo, AL5 que mexeu fora da máquina (onde precisa do gatilho de chamar humano) e conexões. Guia em guia/ (PT) + guia/en + guia/es; README em 3 idiomas. Autor dos commits: linnoff88-dev <linnoff88-dev@gmail.com>.
 
 A regra de degrau precisa bater com `~/projetos/nivel-ia/medir/nivel.py` (funçêo `nivel`, LIMITE_AL4/AL3, CONVERSA_MIN): mudou lá, muda aqui (`nivel_da_sessao`, `LIM`) e no teste `test_mesma_regra_do_nivel_ia`. A regra de subir/descer vive em NIVEIS.md, kit/ficha-papel*, guia (3 idiomas) e é a mesma do ESCADA.md do nivel-ia.
 
