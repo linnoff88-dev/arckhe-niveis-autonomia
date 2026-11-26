@@ -3,7 +3,7 @@
 manual e quanto roda sozinho, na escada AL1 a AL5 (a mesma do kit nivel-ia e do relogio-2027),
 e registra todas as conexões usadas e o que a IA mexeu fora da máquina.
 
-Só lê arquivos locais (~/.claude/projects/**/*.jsonl). Não chama API, não envia nada.
+Só lê arquivos locais (~/.claude/projects/**/*.jsonl). Nêo chama API, nêo envia nada.
 O registro fica em registro/ (fora do git): contagens e uma etiqueta curta da tarefa.
 
 Uso:
@@ -30,11 +30,11 @@ NIVEIS = {
 }
 DEGRAUS = list(NIVEIS)
 
-# limites das regras (mude aqui, e só aqui; são os mesmos do nivel-ia/medir/nivel.py)
+# limites das regras (mude aqui, e só aqui; sêo os mesmos do nivel-ia/medir/nivel.py)
 LIM = {
     "al4_por_msg": 15,       # ações da IA por mensagem sua: 15+ = AL4
     "al3_por_msg": 5,        # 5 a 14 = AL3; menos = AL2
-    "conversa_min": 3,       # aberta por script/bot/timer com 3+ mensagens humanas = alguém conversando, não é AL5
+    "conversa_min": 3,       # aberta por script/bot/timer com 3+ mensagens humanas = alguém conversando, nêo é AL5
 }
 
 LEITURA = {"Read", "Grep", "Glob", "WebSearch", "WebFetch", "ToolSearch", "TaskList",
@@ -126,7 +126,7 @@ def assinatura(texto):
 
 
 def nivel_da_sessao(humano, acoes, headless, via_bot=False):
-    """Degrau da sessão na escada AL2–AL5 (AL1 não tem IA, só existe na ficha).
+    """Degrau da sessêo na escada AL2–AL5 (AL1 nêo tem IA, só existe na ficha).
     AL5: aberta por script, bot ou timer (claude -p) com até 2 mensagens humanas, ou sem nenhuma.
     AL4: pedido de uma pessoa pelo bot (Telegram): a IA conduz o pedido inteiro e a pessoa revisa.
     Conversa no terminal: 15+ ações da IA por mensagem sua = AL4, 5 a 14 = AL3, menos = AL2."""
@@ -144,7 +144,7 @@ def num(nv):
 
 
 def analisar(caminho):
-    """Lê uma sessão e devolve o resumo (ou None)."""
+    """Lê uma sessêo e devolve o resumo (ou None)."""
     sid = os.path.splitext(os.path.basename(caminho))[0]
     humano = leitura = escrita = externo = delega = 0
     ent = None
@@ -233,7 +233,7 @@ def analisar(caminho):
         return None
     pessoa = (ent or "") in ("cli", "") or telegram
     headless = not pessoa
-    # modo mais restrito visto na sessão (se algum momento pediu aprovação, conta)
+    # modo mais restrito visto na sessêo (se algum momento pediu aprovaçêo, conta)
     ordem = ["default", "plan", "acceptEdits", "auto", "bypassPermissions"]
     modo = next((m for m in ordem if m in modos), None)
     nv = nivel_da_sessao(humano, leitura + escrita + externo + delega, headless, telegram)
@@ -301,9 +301,9 @@ def semana(iso):
 
 
 def dominante(r):
-    """conexão que mais pesa na sessão (ignora host e web), para agrupar tarefas repetidas"""
+    """conexêo que mais pesa na sessêo (ignora host e web), para agrupar tarefas repetidas"""
     cs = [(v, k) for k, v in r["conexoes"].items() if not k.startswith(("host:", "web:"))]
-    return max(cs)[1] if cs else "sem conexão"
+    return max(cs)[1] if cs else "sem conexêo"
 
 
 def bloco(sess):
@@ -384,15 +384,15 @@ def cmd_relatorio(a):
         print("\nPor semana (sessões em AL2/AL3/AL4/AL5):")
         for s, c in b["semanas"].items():
             print(f"- {s}: " + " / ".join(str(c[k]) for k in DEGRAUS[1:]))
-    print("\n## Modo de permissão nas sessões com você\n" + ", ".join(f"{k}: {v}" for k, v in sorted(m["modo_de_permissao_com_pessoa"].items(), key=lambda kv: -kv[1])))
-    print("\n## Tarefas que você ainda faz com a IA, repetidas 3+ vezes (projeto + conexão principal)")
+    print("\n## Modo de permissêo nas sessões com você\n" + ", ".join(f"{k}: {v}" for k, v in sorted(m["modo_de_permissao_com_pessoa"].items(), key=lambda kv: -kv[1])))
+    print("\n## Tarefas que você ainda faz com a IA, repetidas 3+ vezes (projeto + conexêo principal)")
     for c in m["com_pessoa"]["tarefas_repetidas"]:
         print(f"- {c['vezes']}x, degrau médio {c['nivel_medio']}: {c['projeto']} via {c['conexao']}")
     print("\n## Tarefas que já rodam sem você, repetidas 3+ vezes")
     for c in m["sem_pessoa"]["tarefas_repetidas"]:
         print(f"- {c['vezes']}x, degrau médio {c['nivel_medio']}: {c['projeto']} via {c['conexao']}")
     print("\n## AL5 que mexeu fora da máquina (publicou, enviou, subiu): confira o gatilho de chamar humano")
-    print("Rodou sozinha e teve efeito lá fora. Cada uma precisa de regra, teto e um alarme que chama você na exceção.")
+    print("Rodou sozinha e teve efeito lá fora. Cada uma precisa de regra, teto e um alarme que chama você na exceçêo.")
     for c in m["al5_fora_da_maquina"]:
         print(f"- {c['vezes']}x ({c['efeitos']} efeitos fora): {c['projeto']} via {c['conexao']}")
     if not m["al5_fora_da_maquina"]:
@@ -400,7 +400,7 @@ def cmd_relatorio(a):
     print("\n## Conexões mais usadas")
     for c in m["conexoes"][:20]:
         print(f"- {c['nome']}: {c['usos']} usos em {c['sessoes']} sessões ({c['sem_pessoa']} sem você), degrau médio AL{c['nivel_soma']/c['sessoes']:.1f}, máximo AL{c['nivel_max']}")
-    print("\nLimites: o nível vem de sinais do log (mensagens humanas, tipo de ação, modo de permissão, se rodou sem terminal). "
+    print("\nLimites: o nível vem de sinais do log (mensagens humanas, tipo de açêo, modo de permissêo, se rodou sem terminal). "
           "Só lê o Claude Code; Codex e chamadas de API feitas dentro de um script ficam fora.")
 
 
