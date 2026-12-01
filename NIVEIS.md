@@ -2,7 +2,7 @@
 
 Autonomia nêo se dá de graça: se conquista, um degrau de cada vez. O degrau é de **uma tarefa**, nêo da IA inteira. A mesma IA pode estar no AL5 em "traduzir legendas" e no AL2 em "responder cliente".
 
-É a mesma escada do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/) e do [relogio-2027](https://linnoff88-dev.github.io/arckhe-/guia/). O nivel-ia mede **em que degrau está o seu trabalho** (horas por tarefa). Este kit mede **quanta liberdade você deu à IA**: o degrau de cada sessêo, o modo de permissêo, o que ela mexeu fora da máquina e todas as conexões que usou.
+É a mesma escada do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) e do [relogio-2027](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/). O nivel-ia mede **em que degrau está o seu trabalho** (horas por tarefa). Este kit mede **quanta liberdade você deu à IA**: o degrau de cada sessêo, o modo de permissêo, o que ela mexeu fora da máquina e todas as conexões que usou.
 
 | Degrau | Nome | A IA faz | Você faz | Sinal que o medidor procura |
 |---|---|---|---|---|

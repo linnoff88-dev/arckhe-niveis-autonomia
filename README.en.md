@@ -1,16 +1,16 @@
 # Autonomy Levels
 
-[![Autonomy Levels](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Autonomy Levels](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-A kit for measuring how much freedom you gave AI for each task, on the **AL1 to AL5** scale: from AL1 (you do it yourself) to AL5 (AI runs on its own, on a schedule, with rules and an alert). It is the same scale as the [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/) kit; this one looks at freedom: permission mode, what the AI changed outside the machine, and where the trigger to call a human needs to exist. It is for people who use AI at work and want to know what they still do by hand and what they can already hand off. You start with a paper form; Claude Code users can enable an automatic log that reads their own sessions, classifies each one, and records every connection used. Requires Python 3 and, for automatic logging, Claude Code history.
+A kit for measuring how much freedom you gave AI for each task, on the **AL1 to AL5** scale: from AL1 (you do it yourself) to AL5 (AI runs on its own, on a schedule, with rules and an alert). It is the same scale as the [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) kit; this one looks at freedom: permission mode, what the AI changed outside the machine, and where the trigger to call a human needs to exist. It is for people who use AI at work and want to know what they still do by hand and what they can already hand off. You start with a paper form; Claude Code users can enable an automatic log that reads their own sessions, classifies each one, and records every connection used. Requires Python 3 and, for automatic logging, Claude Code history.
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Complete guide (landing page + step-by-step): **https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/**
 
 🎬 Video: https://www.youtube.com/watch?v=IBnQDJF2eXw
 
@@ -56,7 +56,7 @@ Everything runs locally, without calling an API. The log is stored in `registro/
 
 ## Limits
 
-It cannot tell whether you approved something in the prompt (only the permission mode); API calls inside scripts appear as `bash:python3`; it does not read Codex (the [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/) kit does); AL1 exists only on the form; the level measures freedom, not correctness.
+It cannot tell whether you approved something in the prompt (only the permission mode); API calls inside scripts appear as `bash:python3`; it does not read Codex (the [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) kit does); AL1 exists only on the form; the level measures freedom, not correctness.
 
 ---
 Part of [ARCKHÉ AI](https://ARCKHÉ AI). Open and free content.

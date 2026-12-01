@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Autonomy Levels AL1–AL5: Measure What AI Does on Its Own</title>
 <meta name="description" content="The niveis-autonomia kit: measure how much freedom you gave AI, on the AL1 (you do it yourself) to AL5 (AI runs on its own) scale, on paper or with automatic tracking. See where you need a trigger to call a human.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -84,7 +85,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -105,7 +106,7 @@
   .techzone{background:var(--bg2)} .techzone section{border-color:var(--line)}
   .nivel{display:grid;grid-template-columns:54px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
   .nivel:last-child{border:none}
-  .nivel .n{width:54px;height:54px;border-radius:14px;background:var(--amb);color:#1a1206;font:800 1.15rem Sora;display:flex;align-items:center;justify-content:center}
+  .nivel .n{width:54px;height:54px;border-radius:14px;background:var(--amb);color:#0a0a14;font:800 1.15rem Sora;display:flex;align-items:center;justify-content:center}
   .nivel h3{font-size:1.1rem;margin-bottom:.25em} .nivel p{margin:.15em 0;color:var(--mut);font-size:.95rem} .nivel p b{color:var(--txt)}
   table.t{width:100%;border-collapse:collapse;font-size:.92rem;margin:1em 0}
   table.t th,table.t td{border-bottom:1px solid var(--line);padding:.6em .7em;text-align:left}
@@ -134,7 +135,7 @@
     <a class="sec" href="#tecnico">Kit (technical)</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/niveis-autonomia" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-niveis-autonomia" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -147,17 +148,17 @@
       <p class="lead">AI that runs on its own makes mistakes in silence, and you only find out after the damage is done. The <b>niveis-autonomia</b> kit measures, from AL1 (you do it yourself) to AL5 (AI runs on its own), how much freedom you gave it on each task, and shows where the trigger that calls you in on exceptions is missing. On paper or automatically.</p>
       <div class="cta">
         <a class="btn" href="#niveis">Understand it in 5 minutes</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/niveis-autonomia" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-niveis-autonomia" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: autonomy scale from AL1 to AL5"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: autonomy scale from AL1 to AL5"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In brief</span>
-  <p>This kit shows you how to measure how much freedom you have given AI for each task, on the AL1 to AL5 scale: from AL1, where you do the work yourself, to AL5, where AI handles an entire process on its own. It uses the same scale as the <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/">nivel-ia</a> kit. This kit focuses on freedom: the permission mode, what AI changed outside your machine, and where you need a trigger to call a human. It is for people who use AI at work and want to know what they still do by hand and what they can hand off. It solves the problem of granting autonomy in the dark, without knowing where AI succeeds and where it goes too far. Start today with a paper form. If you use Claude Code, you can turn on automatic tracking that reads your sessions and records each connection used.</p>
-  <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-en.jpg" alt="Banner: AL1 you work alone, AL2 AI helps, AL3 AI collaborates, AL4 AI takes the lead, AL5 AI runs on its own" loading="lazy" style="width:100%;display:block"></figure>
+  <p>This kit shows you how to measure how much freedom you have given AI for each task, on the AL1 to AL5 scale: from AL1, where you do the work yourself, to AL5, where AI handles an entire process on its own. It uses the same scale as the <a href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/">nivel-ia</a> kit. This kit focuses on freedom: the permission mode, what AI changed outside your machine, and where you need a trigger to call a human. It is for people who use AI at work and want to know what they still do by hand and what they can hand off. It solves the problem of granting autonomy in the dark, without knowing where AI succeeds and where it goes too far. Start today with a paper form. If you use Claude Code, you can turn on automatic tracking that reads your sessions and records each connection used.</p>
+  <figure style="margin:26px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Banner: AL1 you work alone, AL2 AI helps, AL3 AI collaborates, AL4 AI takes the lead, AL5 AI runs on its own" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 
 <section id="video"><div class="wrap"><span class="chip">Video</span><h2>Understand it in 2 and a half minutes</h2><p class="sub">The AL1–AL5 ladder and the call-a-human trigger, on video.</p><div style="position:relative;padding-top:56.25%;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><iframe src="https://www.youtube.com/embed/IBnQDJF2eXw" title="Autonomy levels AL1–AL5 and the call-a-human trigger" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div></div></section>
@@ -175,7 +176,7 @@
 
   <div class="box"><p><b>When in doubt, ask three questions:</b> Did AI get involved? No means AL1. Who did the work? You, using its answer, means AL2; both of you, step by step, means AL3; AI did it and you checked before it went out, means AL4. Were you there? No, it ran on its own, means AL5.</p></div>
   <div class="box"><p><b>The mistake no one notices until it goes wrong:</b> handing everything over at AL5 right away. AI can make mistakes slowly and quietly. You may only discover them after the damage is done. Move up one level at a time, one task at a time.</p></div>
-  <p class="mut">This is the same scale used in the <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/">nivel-ia</a> kit (which level your work is at, in hours) and <a href="https://linnoff88-dev.github.io/arckhe-/guia/">relogio-2027</a> (where the curve is going). This kit measures freedom.</p>
+  <p class="mut">This is the same scale used in the <a href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/">nivel-ia</a> kit (which level your work is at, in hours) and <a href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/">relogio-2027</a> (where the curve is going). This kit measures freedom.</p>
 </div></section>
 
 <section id="gatilho"><div class="wrap">
@@ -228,7 +229,7 @@
   <span class="chip">Action plan</span>
   <h2>Your first week</h2>
   <p class="sub">Five steps. You do not need to install anything until step four.</p>
-  <div class="step"><div class="b">1</div><div><h3>Print the form</h3><p>Open <a href="https://linnoff88-dev.github.io/arckhe-/kit/ficha-papel.en.html"><code>kit/ficha-papel.en.html</code></a> and print it on landscape A4 paper. Put it near your computer.</p></div></div>
+  <div class="step"><div class="b">1</div><div><h3>Print the form</h3><p>Open <a href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/arckhe-/kit/ficha-papel.en.html"><code>kit/ficha-papel.en.html</code></a> and print it on landscape A4 paper. Put it near your computer.</p></div></div>
   <div class="step"><div class="b">2</div><div><h3>Take notes for 5 days</h3><p>One line per task, including the ones you do without AI (AL1). Use a verb and an object ("summarize contract," "reply to email"). Mark the level (AL1 to AL5), the connection, and whether you had to correct it (n, s, or l: no, small, large).</p></div></div>
   <div class="step"><div class="b">3</div><div><h3>Wrap up Friday in 5 minutes</h3><p>Count the lines at each level. Move a task up one level if it has become boringly reliable: AL2→AL3 with no more than 1 major correction in 10 tries, AL3→AL4 with no more than 2 in 20, AL4→AL5 with no more than 2 in 50, no serious errors, and an alert in place. Move it down one level after 1 serious error or 3 major corrections in 10 tries. Keep critical tasks (publishing, customers, payments) at AL4.</p></div></div>
   <div class="step"><div class="b">4</div><div><h3>If you use Claude Code, turn on automatic tracking</h3><p>See the technical section below. It takes a few minutes, then measures on its own.</p></div></div>
@@ -289,7 +290,7 @@
   <span class="chip">Step-by-step guide</span>
   <h2>From clone to report</h2>
   <div class="step"><div class="b">1</div><div><h3>Download the kit</h3><p>Clone the repository.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/niveis-autonomia</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-niveis-autonomia</span>
 <span class="k">cd</span> niveis-autonomia</pre></div></div>
   <div class="step"><div class="b">2</div><div><h3>Scan the records</h3><p>The first run reads the last 30 days. Later runs only read what has changed.</p>
 <pre><span class="k">python3</span> medir/autonomia.py varrer --desde $(date -d <span class="s">"-30 days"</span> +%F)  <span class="c"># last 30 days</span></pre></div></div>
@@ -315,7 +316,7 @@
     <li>Whether an alert exists: the program shows where a trigger to call a human is needed. Only you can check whether it exists.</li>
     <li>Whether you approved in the prompt: it only sees the session's permission mode.</li>
     <li>An API call from inside a script: appears as <code>bash:python3</code>, without the service name.</li>
-    <li>Tools other than Claude Code (for example, Codex): it does not read them. <a href="https://linnoff88-dev.github.io/arckhe-/guia/en/">nivel-ia</a> does.</li>
+    <li>Tools other than Claude Code (for example, Codex): it does not read them. <a href="https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/">nivel-ia</a> does.</li>
     <li>Quality: the level measures freedom, not accuracy. Accuracy is tracked in the form's "needed correction" column.</li>
   </ul>
 </div></section>
@@ -333,7 +334,7 @@
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">systemd</div><div class="pill">Claude Code</div>
     <p style="margin-top:18px">Autonomy Levels AL1–AL5 · free and open kit ·
-      <a href="https://github.com/linnoff88-dev/niveis-autonomia">linnoff88-dev/niveis-autonomia</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-niveis-autonomia">linnoff88-dev/niveis-autonomia</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

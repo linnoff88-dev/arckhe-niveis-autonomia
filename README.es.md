@@ -1,16 +1,16 @@
 # Niveles de autonomía
 
-[![Niveles de autonomía](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Niveles de autonomía](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-Kit para medir cuánta libertad le diste a la IA en cada tarea, en la escala **AL1 a AL5**: desde AL1 (lo haces por tu cuenta) hasta AL5 (la IA funciona sola, con horario, reglas y alarma). Es la misma escala del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/); este kit se enfoca en la libertad: el modo de permisos, lo que la IA hizo fuera de la máquina y dónde debe existir el mecanismo para llamar a una persona. Sirve para quienes usan IA en el trabajo y quieren saber qué todavía hacen a mano y qué ya pueden delegar. Empiezas con una ficha de papel; quienes usan Claude Code pueden activar un registro automático que lee sus propias sesiones, clasifica cada una y anota todas las conexiones utilizadas. Necesitas Python 3 y, para el registro automático, el historial de Claude Code.
+Kit para medir cuánta libertad le diste a la IA en cada tarea, en la escala **AL1 a AL5**: desde AL1 (lo haces por tu cuenta) hasta AL5 (la IA funciona sola, con horario, reglas y alarma). Es la misma escala del kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/); este kit se enfoca en la libertad: el modo de permisos, lo que la IA hizo fuera de la máquina y dónde debe existir el mecanismo para llamar a una persona. Sirve para quienes usan IA en el trabajo y quieren saber qué todavía hacen a mano y qué ya pueden delegar. Empiezas con una ficha de papel; quienes usan Claude Code pueden activar un registro automático que lee sus propias sesiones, clasifica cada una y anota todas las conexiones utilizadas. Necesitas Python 3 y, para el registro automático, el historial de Claude Code.
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=IBnQDJF2eXw
 
@@ -56,7 +56,7 @@ Todo se ejecuta localmente, sin llamar a ninguna API. El registro queda en `regi
 
 ## Límites
 
-No detecta si aprobaste en el prompt (solo el modo de permisos); las llamadas a API dentro de scripts aparecen como `bash:python3`; no lee Codex (el [nivel-ia](https://linnoff88-dev.github.io/arckhe-/guia/) sí lo hace); AL1 solo existe en la ficha; el nivel mide libertad, no exactitud.
+No detecta si aprobaste en el prompt (solo el modo de permisos); las llamadas a API dentro de scripts aparecen como `bash:python3`; no lee Codex (el [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) sí lo hace); AL1 solo existe en la ficha; el nivel mide libertad, no exactitud.
 
 ---
 Parte de [ARCKHÉ AI](https://ARCKHÉ AI). Contenido abierto y gratuito.
