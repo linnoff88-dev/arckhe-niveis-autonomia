@@ -1,12 +1,12 @@
 # Níveis de autonomia
 
-[![Níveis de autonomia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/)
+[![Níveis de autonomia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## O que é
 
-Kit para medir quanta liberdade você deu à IA em cada tarefa, na escada **AL1 a AL5**: do AL1 (você faz sozinho) ao AL5 (a IA roda sozinha, com horário, regra e alarme). É a mesma escada do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/); este aqui olha a liberdade: modo de permissão, o que a IA mexeu fora da máquina e onde precisa existir o gatilho de chamar humano. Serve para quem usa IA no trabalho e quer saber o que ainda faz na mão e o que já pode entregar. Você começa com uma ficha de papel; quem usa o Claude Code liga um registro automático que lê as próprias sessões, classifica cada uma e anota toda conexão usada. Precisa de Python 3 e, para o registro automático, de histórico do Claude Code.
+Kit para medir quanta liberdade você deu à IA em cada tarefa, na escada **AL1 a AL5**: do AL1 (você faz sozinho) ao AL5 (a IA roda sozinha, com horário, regra e alarme). É a mesma escada do kit [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/index.html); este aqui olha a liberdade: modo de permissão, o que a IA mexeu fora da máquina e onde precisa existir o gatilho de chamar humano. Serve para quem usa IA no trabalho e quer saber o que ainda faz na mão e o que já pode entregar. Você começa com uma ficha de papel; quem usa o Claude Code liga um registro automático que lê as próprias sessões, classifica cada uma e anota toda conexão usada. Precisa de Python 3 e, para o registro automático, de histórico do Claude Code.
 
 ## 📖 Guia de uso
 
@@ -56,7 +56,7 @@ Tudo roda local, sem chamar API. O registro fica em `registro/` (fora do git). O
 
 ## Limites
 
-Não vê se você aprovou no prompt (só o modo de permissão); chamadas de API dentro de scripts aparecem como `bash:python3`; não lê o Codex (o [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) lê); AL1 só existe na ficha; o degrau mede liberdade, não acerto.
+Não vê se você aprovou no prompt (só o modo de permissão); chamadas de API dentro de scripts aparecem como `bash:python3`; não lê o Codex (o [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/index.html) lê); AL1 só existe na ficha; o degrau mede liberdade, não acerto.
 
 ---
-Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-niveis-autonomia). Conteúdo aberto e gratuito.
+Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/index.html). Conteúdo aberto e gratuito.
