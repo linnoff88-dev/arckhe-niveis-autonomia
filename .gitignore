@@ -5,4 +5,4 @@ __pycache__/
 logs/
 velho/
 *.codex.log
-guia/assets/# *.png
+guia/assets/# # *.png
