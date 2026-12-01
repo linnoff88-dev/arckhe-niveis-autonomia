@@ -5,6 +5,34 @@ body{font:13px/1.35 Inter,Arial,sans-serif;color:#111;margin:0}
 h1{font-size:18px;margin:0 0 4px} p{margin:2px 0 8px}
 table{width:100%;border-collapse:collapse} th,td{border:1px solid #333;padding:0 6px;height:24px} th{background:#FACC15;text-align:left;font-size:12px;height:auto;padding:4px 6px}
 .k{display:flex;gap:14px;font-size:12px;margin-bottom:8px} .k b{background:#FACC15;padding:0 5px}
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 <h1>Ficha de autonomía: escalera AL1 a AL5</h1>
 <p>Una fila por tarea. Nivel: <b>AL1</b> lo hice solo · <b>AL2</b> la IA ayudó · <b>AL3</b> lo hicimos juntos · <b>AL4</b> la IA dirigió, yo revisé · <b>AL5</b> se ejecutó sola. ¿Corregí? <b>n</b> no · <b>p</b> pequeña · <b>g</b> grande. Conexión = lo que tocó la IA (carpeta, correo electrónico, agenda, sitio web, red social...). ¿Alarma? = en AL5, existe un disparador que te avisa cuando ocurre una excepción. ¿Crítica? <b>s</b> cuando la tarea publica, habla con un cliente, toca pagos o envía correo (se queda en AL4). ¿Error grave? <b>s</b> cuando algo salió mal hacia afuera, se perdieron datos o se gastó lo que no se debía. Incluye las tareas que haces sin IA (AL1).</p>

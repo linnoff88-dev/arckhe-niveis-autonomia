@@ -5,6 +5,34 @@ body{font:13px/1.35 Inter,Arial,sans-serif;color:#111;margin:0}
 h1{font-size:18px;margin:0 0 4px} p{margin:2px 0 8px}
 table{width:100%;border-collapse:collapse} th,td{border:1px solid #333;padding:0 6px;height:24px} th{background:#FACC15;text-align:left;font-size:12px;height:auto;padding:4px 6px}
 .k{display:flex;gap:14px;font-size:12px;margin-bottom:8px} .k b{background:#FACC15;padding:0 5px}
+
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
 </style>
 <h1>Ficha de autonomia: escada AL1 a AL5</h1>
 <p>Uma linha por tarefa. Degrau: <b>AL1</b> fiz sozinho · <b>AL2</b> a IA ajudou · <b>AL3</b> fizemos juntos · <b>AL4</b> ela conduziu, eu revisei · <b>AL5</b> rodou sozinha. Corrigi? <b>n</b> nêo · <b>p</b> pequena · <b>g</b> grande. Conexêo = o que a IA tocou (pasta, e-mail, agenda, site, rede social...). Alarme? = no AL5, existe gatilho que chama você na exceçêo. Crítica? <b>s</b> quando a tarefa publica, fala com cliente, mexe com pagamento ou envia e-mail (para no AL4). Erro grave? <b>s</b> quando saiu errado para fora, perdeu dado ou gastou o que nêo devia. Inclua as tarefas que você faz sem IA (AL1).</p>
