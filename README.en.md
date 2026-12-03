@@ -59,4 +59,4 @@ Everything runs locally, without calling an API. The log is stored in `registro/
 It cannot tell whether you approved something in the prompt (only the permission mode); API calls inside scripts appear as `bash:python3`; it does not read Codex (the [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) kit does); AL1 exists only on the form; the level measures freedom, not correctness.
 
 ---
-Part of [ARCKHÉ AI](https://ARCKHÉ AI). Open and free content.
+Part of [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Open and free content.

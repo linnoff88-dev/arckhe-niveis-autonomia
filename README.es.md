@@ -59,4 +59,4 @@ Todo se ejecuta localmente, sin llamar a ninguna API. El registro queda en `regi
 No detecta si aprobaste en el prompt (solo el modo de permisos); las llamadas a API dentro de scripts aparecen como `bash:python3`; no lee Codex (el [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) sí lo hace); AL1 solo existe en la ficha; el nivel mide libertad, no exactitud.
 
 ---
-Parte de [ARCKHÉ AI](https://ARCKHÉ AI). Contenido abierto y gratuito.
+Parte de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Contenido abierto y gratuito.
