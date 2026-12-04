@@ -1,6 +1,6 @@
 # Autonomy Levels
 
-[![Autonomy Levels](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/)
+[![Autonomy Levels](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

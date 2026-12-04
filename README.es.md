@@ -1,6 +1,6 @@
 # Niveles de autonomía
 
-[![Niveles de autonomía](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/es/)
+[![Niveles de autonomía](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/)](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
