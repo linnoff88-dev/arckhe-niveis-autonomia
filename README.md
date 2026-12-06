@@ -59,4 +59,4 @@ Tudo roda local, sem chamar API. O registro fica em `registro/` (fora do git). O
 Não vê se você aprovou no prompt (só o modo de permissão); chamadas de API dentro de scripts aparecem como `bash:python3`; não lê o Codex (o [nivel-ia](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/guia/) lê); AL1 só existe na ficha; o degrau mede liberdade, não acerto.
 
 ---
-Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-niveis-autonomia). Conteúdo aberto e gratuito.
+Parte do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-niveis-autonomia/). Conteúdo aberto e gratuito.
